@@ -1,13 +1,13 @@
-#Eclipse (I prefer)
+# Eclipse (I prefer)
 
-#Linux
-##gcc
+# Linux
+## gcc
 
-#Windows
-##Code Blocks
-##Dev-CPP
+# Windows
+## Code Blocks
+## Dev-CPP
 
-#Online Compiler
+# Online Compiler
 [[Geeks for geeks][http://code.geeksforgeeks.org/]]
 http://ideone.com/
 http://codepad.org/
