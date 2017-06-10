@@ -11,8 +11,8 @@
 
 # Online Compiler
 
-Geeks for geeks --> http://code.geeksforgeeks.org/
+[[Geeks for geeks|http://code.geeksforgeeks.org/]]
 
 [[Ideone|http://ideone.com/]]
 
-Codepad --> http://codepad.org/
+[[Codepad|http://codepad.org/]]
