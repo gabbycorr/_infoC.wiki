@@ -1,13 +1,16 @@
 # Eclipse 
 
-(I prefer)
+I prefer that [[compiler|https://eclipse.org/ide/]].
 
 # Linux
-## gcc
+
+[[gcc|https://en.wikipedia.org/wiki/GNU_Compiler_Collection]]
 
 # Windows
-## Code Blocks
-## Dev-CPP
+
+[[Code Blocks|http://www.codeblocks.org/downloads/26]]
+
+[[Dev-CPP|http://www.bloodshed.net/download.html]]
 
 # Online Compiler
 
