@@ -13,6 +13,6 @@
 
 Geeks for geeks --> http://code.geeksforgeeks.org/
 
-Ideone --> http://ideone.com/
+[[Ideone|http://ideone.com/]]
 
 Codepad --> http://codepad.org/
